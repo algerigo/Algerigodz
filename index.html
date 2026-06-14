@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AlgeriGo | Go back to your roots</title>
+  <meta name="description" content="AlgeriGo accompagne la diaspora, les voyageurs et les investisseurs pour découvrir, revenir et investir en Algérie." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" aria-label="Navigation principale">
+    <a class="brand" href="#accueil" aria-label="AlgeriGo accueil">
+      <img src="assets/AlgeriGO_logo.png" alt="Logo AlgeriGo" />
+      <span>AlgeriGo</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections du site">
+      <a href="#services">Services</a>
+      <a href="#sahara">Sahara</a>
+      <a href="#circuits">Circuits Alger</a>
+      <a href="#littoral">Littoral</a>
+      <a href="#spirituel">Spirituel</a>
+      <a href="#investir">Investir</a>
+      <a href="#relocation">Vivre ici</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#contact">Être accompagné</a>
+  </header>
+
+  <main id="accueil">
+    <section class="hero" style="background-image: url('assets/hero-alger.png'); background-size: cover; background-position: center;" aria-labelledby="hero-title">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Diaspora, voyageurs, investisseurs</p>
+        <h1 id="hero-title">Expériences authentiques en Algérie.</h1>
+        <p class="hero-copy">AlgeriGo propose des expériences immersives pour découvrir l'Algérie au-delà du tourisme classique : histoire, culture vivante, rencontres locales et immersion réelle.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#sahara">Découvrir le Sahara</a>
+          <a class="button secondary" href="#contact">Préparer mon projet</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-band" aria-label="Promesse AlgeriGo">
+      <div><strong>Information claire</strong><span>Guides pratiques et recommandations ciblées</span></div>
+      <div><strong>Réseau fiable</strong><span>Prestataires, experts et partenaires vérifiés</span></div>
+      <div><strong>Accompagnement humain</strong><span>Un parcours adapté à votre situation</span></div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading">
+        <p class="eyebrow">Trois portes d’entrée</p>
+        <h2>Choisissez le parcours qui correspond à votre projet.</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card discover">
+          <img class="service-image" src="assets/tourisme-alger.jpg" alt="Alger entre mémoire et authenticité avec AlgeriGo" />
+          <div class="icon">✈</div>
+          <h3>Découvrir l’Algérie autrement</h3>
+          <p>Voyages immersifs, circuits culturels, expériences sahariennes, tourisme patrimonial et immersion chez l’habitant.</p>
+          <a href="#contact">Planifier un séjour</a>
+        </article>
+        <article class="service-card return">
+          <img class="service-image" src="assets/installation-algerie.png" alt="Accompagnement AlgeriGo pour un nouveau départ en Algérie" />
+          <div class="icon">⌂</div>
+          <h3>Revenir au pays</h3>
+          <p>Conseil administratif, installation, logement, orientation professionnelle, accompagnement familial et mise en relation locale.</p>
+          <a href="#contact">Préparer un retour</a>
+        </article>
+        <article class="service-card invest">
+          <img class="service-image" src="assets/investir-algerie.png" alt="AlgeriGo pour investir et explorer les opportunités en Algérie" />
+          <div class="icon">◆</div>
+          <h3>Explorer des opportunités</h3>
+          <p>Orientation vers l’immobilier, l’agriculture, le tourisme, les petits projets entrepreneuriaux et les études de faisabilité simplifiées.</p>
+          <a href="#contact">Explorer les opportunités</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section sahara-section" id="sahara">
+      <div class="section-heading">
+        <p class="eyebrow">Découverte du Sahara algérien</p>
+        <h2>Explorez les merveilles du désert - Novembre à avril.</h2>
+        <p>Les destinations sahariennes offrent une immersion totale dans paysages minéraux, culture nomade et hérit age immatériel du Sahara algérien.</p>
+      </div>
+      <div class="sahara-grid">
+        <article class="sahara-card">
+          <img class="sahara-image" src="assets/sahara-djanet.png" alt="Djanet - Oasis du Sahara algérien" />
+          <h3>Djanet - L'Oasis isolée</h3>
+          <p>Au cœur du Sahara, Djanet offre des paysages lunaires et une immersion totale loin des circuits touristiques conventionnels.</p>
+          <ul class="sahara-features">
+            <li>Oasis traditionnelle</li>
+            <li>Paysages minéraux</li>
+            <li>Marchés authentiques</li>
+          </ul>
+          <a href="#contact" class="link-arrow">En savoir plus</a>
+        </article>
+        <article class="sahara-card">
+          <img class="sahara-image" src="assets/sahara-tassili.png" alt="Tassili N'Ajjer - Art préhistorique du Sahara" />
+          <h3>Tassili N'Ajjer - Patrimoine préhistorique</h3>
+          <p>Site UNESCO avec l'une des plus grandes collections d'art rupestre préhistorique du monde. Une fenêtre sur 10 000 ans d'histoire.</p>
+          <ul class="sahara-features">
+            <li>Art rupestre UNESCO</li>
+            <li>Randonnées désertiques</li>
+            <li>Guides spécialisés</li>
+          </ul>
+          <a href="#contact" class="link-arrow">En savoir plus</a>
+        </article>
+        <article class="sahara-card">
+          <img class="sahara-image" src="assets/sahara-hoggar.png" alt="Hoggar - Montagnes du Sahara central" />
+          <h3>Hoggar - Montagnes mythiques</h3>
+          <p>Les pics volcaniques de Hoggar dominent le Sahara central. Expérience de trekking et immersion avec la culture Tuareg.</p>
+          <ul class="sahara-features">
+            <li>Trekking de montagne</li>
+            <li>Couchers de soleil legendaires</li>
+            <li>Culture Tuareg</li>
+          </ul>
+          <a href="#contact" class="link-arrow">En savoir plus</a>
+        </article>
+      </div>
+      <div class="sahara-cta">
+        <p><strong>Période recommandée :</strong> Novembre à avril</p>
+        <p><strong>Durée moyenne :</strong> 7 à 14 jours</p>
+        <a class="button primary" href="#contact">Planifier mon expérience Sahara</a>
+      </div>
+    </section>
+
+    <section class="section littoral-section" id="littoral">
+      <div class="section-heading">
+        <p class="eyebrow">Tour du littoral algérien</p>
+        <h2>Découvrez les 11 perles côtières de la Méditerranée.</h2>
+        <p>De la Kabylie à l'Oranie, explorez les plages, ports de pêche et villes côtières authentiques de l'Algérie.</p>
+      </div>
+      
+      <div class="wilaya-selector-container">
+        <div class="wilaya-buttons">
+          <button class="wilaya-btn active" data-wilaya="alger">Alger</button>
+          <button class="wilaya-btn" data-wilaya="tipaza">Tipaza</button>
+          <button class="wilaya-btn" data-wilaya="boumerdes">Boumerdès</button>
+          <button class="wilaya-btn" data-wilaya="bejaia">Béjaïa</button>
+          <button class="wilaya-btn" data-wilaya="jijel">Jijel</button>
+          <button class="wilaya-btn" data-wilaya="skikda">Skikda</button>
+          <button class="wilaya-btn" data-wilaya="annaba">Annaba</button>
+          <button class="wilaya-btn" data-wilaya="mostaganem">Mostaganem</button>
+          <button class="wilaya-btn" data-wilaya="oran">Oran</button>
+          <button class="wilaya-btn" data-wilaya="ain-temouchent">Aïn Témouchent</button>
+          <button class="wilaya-btn" data-wilaya="tlemcen">Tlemcen</button>
+        </div>
+
+        <div class="wilaya-content" id="wilaya-content">
+          <!-- This will be populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section circuits-section" id="circuits">
+      <div class="section-heading wide">
+        <p class="eyebrow">Circuits - Alger, capitale et histoire</p>
+        <h2>Découvrir Alger avec prise en charge incluse.</h2>
+        <p>Tous les circuits incluent l’accueil à l’aéroport, le transfert privé avec chauffeur et l’assistance à l’arrivée.</p>
+        <p class="currency-note">Équivalents en euros indiqués à titre estimatif, sur la base d’environ 1 EUR = 154 DZD.</p>
+      </div>
+      <div class="circuit-grid">
+        <article class="circuit-card">
+          <div class="circuit-meta">1 jour · Historique</div>
+          <h3>Alger la Blanche & Casbah</h3>
+          <p>Expérience immersive historique autour de la Casbah d’Alger, du Palais des Raïs, de la Mosquée Ketchaoua, de la Rue de la Marine et du front de mer.</p>
+          <ul>
+            <li>Casbah d’Alger, site UNESCO</li>
+            <li>Déjeuner traditionnel algérois</li>
+            <li>Hôtels 2★, 3★ ou 4★ vue mer recommandés</li>
+          </ul>
+          <strong class="price">À partir de 6 500 DA (env. 42 €) / personne</strong>
+        </article>
+        <article class="circuit-card">
+          <div class="circuit-meta">1 jour · Méditerranéen</div>
+          <h3>Alger entre mer et modernité</h3>
+          <p>Découverte urbaine entre La Corniche, le Jardin d’Essai du Hamma, le Mémorial du Martyr, le centre-ville colonial et une pause café en bord de mer.</p>
+          <ul>
+            <li>Front de mer et baie d’Alger</li>
+            <li>Place de l’Émir Abdelkader</li>
+            <li>Hôtels urbains, 3★ ou 4★ recommandés</li>
+          </ul>
+          <strong class="price">À partir de 5 500 DA (env. 36 €) / personne</strong>
+        </article>
+        <article class="circuit-card">
+          <div class="circuit-meta">2 jours · Patrimoine vivant</div>
+          <h3>Alger spirituelle & traditions</h3>
+          <p>Culture, spiritualité et traditions avec Casbah approfondie, mosquées historiques, ateliers artisanaux et quartiers historiques.</p>
+          <ul>
+            <li>Visite guidée approfondie</li>
+            <li>Artisanat : cuivre et zellige</li>
+            <li>Maisons d’hôtes, hôtels 3★ ou boutique 4★</li>
+          </ul>
+          <strong class="price">À partir de 12 000 DA (env. 78 €) / personne</strong>
+        </article>
+        <article class="circuit-card">
+          <div class="circuit-meta">Expérience locale</div>
+          <h3>Alger authentique</h3>
+          <p>Immersion hors circuits touristiques avec marchés populaires, quartiers traditionnels, cuisine locale chez l’habitant et rencontre avec des artisans.</p>
+          <ul>
+            <li>Bab El Oued et quartiers populaires</li>
+            <li>Rencontres et cuisine locale</li>
+            <li>Auberges, hôtels 3★ ou hébergements boutique</li>
+          </ul>
+          <strong class="price">À partir de 7 000 DA (env. 45 €) / personne</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section spiritual-section" id="spirituel">
+      <div class="section-heading">
+        <p class="eyebrow">Séjour spirituel et découverte religieuse</p>
+        <h2>Immersion dans l'Islam et le patrimoine religieux algérien.</h2>
+        <p>Découvrez l'architecture islamique, les sites religieux historiques et participez à des cours de Coran et d'études religieuses dans un cadre authentique.</p>
+      </div>
+      <div class="spiritual-grid">
+        <article class="spiritual-card">
+          <img class="spiritual-image" src="assets/spiritual-mosque.png" alt="Grande Mosquée d'Alger - Architecture islamique" />
+          <h3>Grande Mosquée d'Alger</h3>
+          <p>Chef-d'œuvre d'architecture islamique contemporaine avec ses dômes turquoise et ses mosaïques, offrant une expérience spirituelle authentique.</p>
+          <ul>
+            <li>Visite guidée spirituelle</li>
+            <li>Exposition calligraphie coranique</li>
+            <li>Rencontre avec les étudiants</li>
+          </ul>
+          <a href="#contact" class="link-arrow">Visiter</a>
+        </article>
+        <article class="spiritual-card">
+          <h3>Cours de Coran & Études religieuses</h3>
+          <p>Séjours éducatifs avec enseignants spécialisés, étude des textes islamiques et immersion dans la tradition savante algérienne.</p>
+          <ul>
+            <li>Cours intensifs de Coran</li>
+            <li>Études religieuses avancées</li>
+            <li>Hébergement dans des institutions</li>
+          </ul>
+          <a href="#contact" class="link-arrow">S'inscrire</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section investment-section" id="investir">
+      <div class="section-heading">
+        <p class="eyebrow">Investir et prospérer en Algérie</p>
+        <h2>Découvrez les opportunités économiques de l'Algérie.</h2>
+        <p>Avec AlgeriGo, prospectez des opportunités immobilières, agricoles, touristiques et entrepreneuriales avec accompagnement complet.</p>
+      </div>
+      <div class="investment-grid">
+        <article class="investment-card">
+          <div class="investment-icon">🏢</div>
+          <h3>Immobilier & Résidentiel</h3>
+          <p>Prospection de propriétés, identification de zones de développement, et conseils sur l'investissement immobilier en Algérie.</p>
+          <ul>
+            <li>Visites de propriétés</li>
+            <li>Analyse du marché</li>
+            <li>Conseils juridiques</li>
+          </ul>
+          <a href="#contact" class="link-arrow">Débuter la prospection</a>
+        </article>
+        <article class="investment-card">
+          <div class="investment-icon">🌾</div>
+          <h3>Agriculture & Terroirs</h3>
+          <p>Exploration des terres agricoles, variétés locales et opportunités d'investissement agricole et agro-tourisme.</p>
+          <ul>
+            <li>Visite de fermes</li>
+            <li>Conseil en agriculture</li>
+            <li>Projets agro-tourisme</li>
+          </ul>
+          <a href="#contact" class="link-arrow">Découvrir</a>
+        </article>
+        <article class="investment-card">
+          <div class="investment-icon">🏨</div>
+          <h3>Tourisme & Hospitalité</h3>
+          <p>Projets d'hôtellerie, gîtes, restaurants et infrastructure touristique avec étude de marché locale.</p>
+          <ul>
+            <li>Étude de faisabilité</li>
+            <li>Analyse concurrentielle</li>
+            <li>Partenariats locaux</li>
+          </ul>
+          <a href="#contact" class="link-arrow">Évaluer un projet</a>
+        </article>
+        <article class="investment-card">
+          <div class="investment-icon">��</div>
+          <h3>Entrepreneuriat & PME</h3>
+          <p>Création d'entreprise, recherche de partenaires locaux et mise en relation avec l'écosystème entrepreneurial.</p>
+          <ul>
+            <li>Conseils création</li>
+            <li>Réseau de partenaires</li>
+            <li>Support administratif</li>
+          </ul>
+          <a href="#contact" class="link-arrow">Créer mon projet</a>
+        </article>
+      </div>
+      <div class="services-included">
+        <h3>Services inclus pour tout investissement</h3>
+        <ul class="services-checklist">
+          <li>✓ Accueil aéroport et transfert</li>
+          <li>✓ Prospection sur site</li>
+          <li>✓ Guide local spécialisé</li>
+          <li>✓ Assistance juridique & administrative</li>
+          <li>✓ Logement & restauration</li>
+          <li>✓ Mise en relation partenaires</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section relocation-section" id="relocation">
+      <div class="section-heading">
+        <p class="eyebrow">Vivre ou se réinstaller en Algérie</p>
+        <h2>Accompagnement complet pour votre nouvelle vie en Algérie.</h2>
+        <p>De la recherche de logement à l'intégration locale, AlgeriGo vous guide dans chaque étape de votre installation.</p>
+      </div>
+      <div class="relocation-grid">
+        <article class="relocation-card">
+          <div class="relocation-icon">🏘️</div>
+          <h3>Découverte de villes & quartiers</h3>
+          <p>Visite approfondie des quartiers, présentation des modes de vie locaux et identification de zones adaptées à votre profil.</p>
+          <a href="#contact" class="link-arrow">Explorer les quartiers</a>
+        </article>
+        <article class="relocation-card">
+          <div class="relocation-icon">🏠</div>
+          <h3>Recherche de logement</h3>
+          <p>Aide complète pour la recherche d'appartement ou maison, négociation de contrats et conseils légaux.</p>
+          <a href="#contact" class="link-arrow">Chercher un logement</a>
+        </article>
+        <article class="relocation-card">
+          <div class="relocation-icon">📋</div>
+          <h3>Support administratif</h3>
+          <p>Assistance pour les démarches administratives, documentation et mise à jour des registres légaux.</p>
+          <a href="#contact" class="link-arrow">Aide administrative</a>
+        </article>
+        <article class="relocation-card">
+          <div class="relocation-icon">🎓</div>
+          <h3>Découverte scolaire</h3>
+          <p>Pour les familles : visite d'écoles, conseils éducatifs et intégration des enfants dans le système scolaire.</p>
+          <a href="#contact" class="link-arrow">Trouver une école</a>
+        </article>
+        <article class="relocation-card">
+          <div class="relocation-icon">👨‍👩‍👧‍👦</div>
+          <h3>Support familial</h3>
+          <p>Accompagnement pour la famille entière : intégration sociale, santé, éducation et bien-être général.</p>
+          <a href="#contact" class="link-arrow">Support familial</a>
+        </article>
+        <article class="relocation-card">
+          <div class="relocation-icon">🤝</div>
+          <h3>Mise en relation & réseaux</h3>
+          <p>Connection avec la communauté locale, réseaux professionnels et groupes d'expatriés.</p>
+          <a href="#contact" class="link-arrow">Rejoindre le réseau</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="split-section" id="parcours">
+      <div>
+        <p class="eyebrow">Pour qui ?</p>
+        <h2>Une plateforme pensée pour ceux qui ont un lien, une curiosité ou un projet avec l’Algérie.</h2>
+      </div>
+      <div class="audience-list">
+        <div><strong>Diaspora algérienne</strong><span>France, Belgique, Canada, Royaume-Uni, Allemagne, pays du Golfe.</span></div>
+        <div><strong>Voyageurs étrangers</strong><span>Touristes, créateurs de contenu, journalistes et chercheurs.</span></div>
+        <div><strong>Investisseurs</strong><span>Entrepreneurs, PME étrangères, fonds d’investissement et porteurs de projets.</span></div>
+      </div>
+    </section>
+
+    <section class="innovation" id="investir">
+      <div class="innovation-copy">
+        <p class="eyebrow">Positionnement AlgeriGo</p>
+        <h2>Une passerelle entre l’Algérie et le monde.</h2>
+        <p>AlgeriGo n’est pas seulement une agence de voyage. C’est une plateforme entre tourisme expérientiel, accompagnement de la diaspora et opportunités économiques.</p>
+      </div>
+      <div class="feature-list" aria-label="Fonctionnalités envisagées">
+        <span>Tourisme expérientiel</span>
+        <span>Retour au pays</span>
+        <span>Opportunités économiques</span>
+        <span>Parcours personnalisés</span>
+        <span>Cartographie interactive</span>
+        <span>Réseau d’experts</span>
+      </div>
+    </section>
+
+    <section class="section map-section" id="destinations-map">
+      <div class="section-heading">
+        <p class="eyebrow">Carte interactive</p>
+        <h2>Explorez les destinations AlgeriGo sur la carte.</h2>
+        <p>Cliquez sur les marqueurs pour découvrir les offres disponibles dans chaque région.</p>
+      </div>
+      <div id="map-container">
+        <div id="interactive-map" style="width: 100%; height: 600px; border-radius: 8px; overflow: hidden; box-shadow: 0 10px 30px rgba(0, 60, 45, 0.07);"></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-card">
+        <div>
+          <p class="eyebrow">Commencer</p>
+          <h2>Parlez-nous de votre projet en Algérie.</h2>
+          <p>Que vous prépariez un voyage, un retour ou un investissement, AlgeriGo vous aide à clarifier les étapes et à identifier les bons contacts.</p>
+        </div>
+        <form class="contact-form" action="https://formspree.io/f/mzdqvyva" method="POST" aria-label="Formulaire de contact AlgeriGo">
+          <input type="hidden" name="_subject" value="Nouvelle demande depuis le site AlgeriGo" />
+          <label>
+            Nom complet
+            <input type="text" name="name" placeholder="Votre nom" autocomplete="name" required />
+          </label>
+          <label>
+            Type de projet
+            <select name="project" required>
+              <option value="">Choisir un parcours</option>
+              <option>Découvrir l’Algérie</option>
+              <option>Revenir au pays</option>
+              <option>Investir en Algérie</option>
+            </select>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="vous@email.com" autocomplete="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" placeholder="Expliquez votre besoin en quelques lignes"></textarea>
+          </label>
+          <button type="submit">Envoyer ma demande</button>
+          <p class="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-branding">
+        <img src="assets/AlgeriGO_logo.png" alt="Logo AlgeriGo" />
+        <span>AlgeriGo - Go back to your roots</span>
+      </div>
+      <div class="footer-social">
+        <p>Suivez-nous sur les réseaux sociaux</p>
+        <div class="social-links">
+          <a href="https://wa.me/213670165659" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp AlgeriGo" class="social-icon whatsapp">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-4.255.949c-1.299.598-2.445 1.431-3.323 2.455-.878 1.025-1.452 2.197-1.678 3.456-.226 1.26-.037 2.596.515 3.836.552 1.24 1.368 2.309 2.394 3.095 1.026.786 2.227 1.244 3.525 1.304.723.04 1.448-.066 2.155-.304.707-.237 1.35-.638 1.888-1.186.537-.548.94-1.252 1.176-2.017.237-.765.304-1.578.201-2.374-.103-.796-.376-1.536-.795-2.197-.42-.66-1.002-1.189-1.72-1.56-.718-.371-1.568-.566-2.449-.566"/>
+            </svg>
+            <span>WhatsApp</span>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61589078487735" target="_blank" rel="noopener noreferrer" aria-label="Facebook AlgeriGo" class="social-icon facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+            <span>Facebook</span>
+          </a>
+          <a href="https://www.instagram.com/algeri.go/" target="_blank" rel="noopener noreferrer" aria-label="Instagram AlgeriGo" class="social-icon instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0m5.521 12c0 3.041-2.48 5.519-5.521 5.519-3.041 0-5.521-2.479-5.521-5.519 0-3.04 2.48-5.519 5.521-5.519 3.041 0 5.521 2.479 5.521 5.519m1.542-5.681c-.71 0-1.289-.579-1.289-1.289s.579-1.289 1.289-1.289 1.289.579 1.289 1.289-.578 1.289-1.289 1.289M12 2.838c3.403 0 3.802.016 5.15.076 1.241.057 1.912.27 2.359.45.593.231 1.019.506 1.462.949.443.443.718.869.95 1.462.18.446.393 1.118.45 2.359.06 1.348.076 1.747.076 5.15s-.016 3.802-.076 5.15c-.057 1.241-.27 1.912-.45 2.359-.231.593-.506 1.019-.949 1.462-.443.443-.869.718-1.462.95-.446.18-1.118.393-2.359.45-1.348.06-1.747.076-5.15.076s-3.802-.016-5.15-.076c-1.241-.057-1.912-.27-2.359-.45-.593-.231-1.019-.506-1.462-.949-.443-.443-.718-.869-.95-1.462-.18-.446-.393-1.118-.45-2.359-.06-1.348-.076-1.747-.076-5.15s.016-3.802.076-5.15c.057-1.241.27-1.912.45-2.359.231-.593.506-1.019.949-1.462.443-.443.869-.718 1.462-.95.446-.18 1.118-.393 2.359-.45 1.348-.06 1.747-.076 5.15-.076"/>
+            </svg>
+            <span>Instagram</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-contact-quick">
+      <a href="https://wa.me/213670165659" target="_blank" rel="noopener noreferrer" class="whatsapp-button-footer">
+        Contactez-nous via WhatsApp
+      </a>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/213670165659" target="_blank" rel="noopener noreferrer" class="whatsapp-floating" aria-label="Ouvrir WhatsApp"></a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
